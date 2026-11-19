@@ -80,10 +80,10 @@ public class BTTH_Thu6_LTHDT {
                             timThay = true;
                             break;
                         }
-                        
-                        if (!timThay) {
+                    }
+                    
+                    if (!timThay) {
                         System.out.println("Khong tim thay sach!");
-                        }
                     }
                 }
                 

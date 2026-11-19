@@ -8,20 +8,26 @@ package btth_thu6_lthdt;
  *
  * @author admin
  */
+import java.time.Year;
 public class Sach {
-    public String maSach;
-    public String tieuDe;
-    public String tacGia;
-    public int namXuatBan;
-    public int soLuong;
+    private String maSach;
+    private String tieuDe;
+    private String tacGia;
+    private int namXuatBan;
+    private int soLuong;
 
-    public Sach(String maSach, String tieuDe, String tacGia, int namXuatBan, int soLuong) {
+    public Sach(String maSach, String tieuDe, String tacGia,
+                int namXuatBan, int soLuong) {
         this.maSach = maSach;
         this.tieuDe = tieuDe;
         this.tacGia = tacGia;
-        this.namXuatBan = namXuatBan;
-        this.soLuong = soLuong;
+        
+        setNamXuatBan(namXuatBan);
+        setSoLuong(soLuong);
     }
+
+    
+    
     
     public void hienThiThongTin(){
         System.out.println("===== THONG TIN SACH =====");
@@ -62,7 +68,13 @@ public class Sach {
     }
 
     public void setNamXuatBan(int namXuatBan) {
-        this.namXuatBan = namXuatBan;
+        int currentYear = Year.now().getValue();
+
+        if (namXuatBan > 0 && namXuatBan <= currentYear) {
+            this.namXuatBan = namXuatBan;
+        } else {
+            System.out.println("Nam xuat ban khong hop le!");
+        }
     }
 
     public int getSoLuong() {
@@ -70,7 +82,11 @@ public class Sach {
     }
 
     public void setSoLuong(int soLuong) {
-        this.soLuong = soLuong;
+        if (soLuong >= 0) {
+            this.soLuong = soLuong;
+        } else {
+            System.out.println("So luong khong duoc am!");
+        }
     }
 }
 
