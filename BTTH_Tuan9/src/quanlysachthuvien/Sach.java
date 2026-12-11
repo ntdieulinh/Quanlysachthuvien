@@ -10,7 +10,7 @@ package quanlysachthuvien;
  */
 import java.util.Scanner;
 
-public abstract class Sach {
+public abstract class Sach implements IThanhtien {
     protected String maSach;
     protected String ngayNhap;
     protected double donGia;

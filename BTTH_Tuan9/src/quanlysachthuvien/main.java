@@ -32,6 +32,7 @@ public class main {
             System.out.println("6. Tinh tong thanh tien sach tham khao");
             System.out.println("7. Tinh trung binh don gia sach tham khao");
             System.out.println("8. Xuat sach giao khoa cua NXB X");
+            System.out.println("9. Tinh tong tien tat ca sach trong thu vien");
             System.out.println("0. Thoat");
             System.out.print("Nhap lua chon: ");
 
@@ -135,6 +136,24 @@ public class main {
                     if (!timThay) {
                         System.out.println("Khong tim thay sach cua NXB X!");
                     }
+                }
+
+                case 9 -> {
+
+                    double tongTien = 0;
+
+                    // Tinh tien tat ca sach giao khoa
+                    for (SachGiaoKhoa sach : dsSGK) {
+                        tongTien += sach.tinhThanhTien();
+                    }
+
+                    // Tinh tien tat ca sach tham khao
+                    for (SachThamKhao sach : dsSTK) {
+                        tongTien += sach.tinhThanhTien();
+                    }
+
+                    System.out.println("\n===== TONG TIEN TOAN BO SACH =====");
+                    System.out.println("Tong tien: " + tongTien + " VND");
                 }
 
                 case 0 -> System.out.println("Ket thuc chuong trinh!");

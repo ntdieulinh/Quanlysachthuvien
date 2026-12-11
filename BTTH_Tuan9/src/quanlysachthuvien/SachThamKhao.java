@@ -12,7 +12,7 @@ import java.util.Scanner;
 
 public class SachThamKhao extends Sach {
 
-    private double thue;
+    public double thue;
 
     // Constructor khong tham so
     public SachThamKhao() {
