@@ -10,7 +10,7 @@ import java.util.Scanner;
  *
  * @author admin
  */
-public class Sach {
+public abstract class Sach implements ITinhTien {
     private String maSach;
     private String tenSach;
     private String tacGia;
@@ -86,8 +86,7 @@ public class Sach {
     }
 
     // nhap thong tin sach
-    public void nhap() {
-        Scanner sc = new Scanner(System.in);
+    public void nhap(Scanner sc) {
 
         System.out.print("Nhap ma sach: ");
         maSach = sc.nextLine();
@@ -106,16 +105,19 @@ public class Sach {
 
         System.out.print("Nhap so luong: ");
         soLuong = Integer.parseInt(sc.nextLine());
-    }
-
+}
+    
+    @Override
+        public abstract double tinhThanhTien();
+    
     // hien thi thong tin
-    public void hienThi() {
-
-        System.out.println("Ma sach: " + maSach);
-        System.out.println("Ten sach: " + tenSach);
-        System.out.println("Tac gia: " + tacGia);
-        System.out.println("Nam xuat ban: " + namXuatBan);
-        System.out.println("Don gia: " + donGia);
-        System.out.println("So luong: " + soLuong);
+    @Override
+    public String toString() {
+        return "Ma sach: " + maSach
+                + "\nTen sach: " + tenSach
+                + "\nTac gia: " + tacGia
+                + "\nNam xuat ban: " + namXuatBan
+                + "\nDon gia: " + donGia
+                + "\nSo luong: " + soLuong;
     }
 }

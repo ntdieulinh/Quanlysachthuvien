@@ -4,6 +4,8 @@
  */
 package quanlythuvien;
 
+import java.util.ArrayList;
+import java.util.Scanner;
 /**
  *
  * @author admin
@@ -14,14 +16,32 @@ public class main {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        Sach s = new Sach();
+        Scanner sc = new Scanner(System.in);
 
-        // nhap thong tin sach
-        s.nhap();
+        ArrayList<Sach> ds = new ArrayList<>();
 
-        // hien thi thong tin sach
-        System.out.println("\n===== THONG TIN SACH =====");
-        s.hienThi();
-    }
-    
+        System.out.println("NHAP SACH GIAO KHOA");
+        SachGiaoKhoa sgk = new SachGiaoKhoa();
+        sgk.nhap(sc);
+        ds.add(sgk);
+
+        System.out.println("\nNHAP SACH THAM KHAO");
+        SachThamKhao stk = new SachThamKhao();
+        stk.nhap(sc);
+        ds.add(stk);
+
+        System.out.println("\n===== DANH SACH SACH =====");
+
+        double tongTien = 0;
+
+        for (Sach s : ds) {
+            System.out.println(s.toString());
+            tongTien += s.tinhThanhTien();
+        }
+
+        System.out.println("\nTong tien tat ca sach: "
+                + tongTien);
+
+        sc.close();
+    }   
 }
