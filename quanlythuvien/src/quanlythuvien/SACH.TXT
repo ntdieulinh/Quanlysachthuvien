@@ -1,0 +1,6 @@
+SGK;S01;Lap trinh Java;Nguyen Van An;NXB Giao Duc;2024;50000;10;Moi
+SGK;S02;Tin hoc dai cuong;Tran Van Binh;NXB Tre;2023;60000;15;Cu
+SGK;S03;Co so du lieu;Le Van Nam;NXB Giao Duc;2022;75000;8;Moi
+STK;S04;Java nang cao;Pham Thi Lan;NXB Tre;2023;80000;5;10
+STK;S05;Lap trinh huong doi tuong;Nguyen Van Hoa;NXB Kim Dong;2024;90000;7;5
+STK;S06;Cau truc du lieu;Tran Van Minh;NXB Giao Duc;2022;70000;12;8
