@@ -19,10 +19,11 @@ public class SachGiaoKhoa extends Sach {
     }
 
     public SachGiaoKhoa(String maSach, String tenSach,
-                        String tacGia, int namXuatBan,
-                        double donGia, int soLuong, String tinhTrang) {
+                        String tacGia, String nhaXuatBan,
+                        int namXuatBan, double donGia, 
+                        int soLuong, String tinhTrang) {
 
-        super(maSach, tenSach, tacGia,
+        super(maSach, tenSach, tacGia, nhaXuatBan,
                 namXuatBan, donGia, soLuong);
 
         this.tinhTrang = tinhTrang;

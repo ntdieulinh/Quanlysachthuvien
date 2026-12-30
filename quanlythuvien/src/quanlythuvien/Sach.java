@@ -14,6 +14,7 @@ public abstract class Sach implements ITinhTien {
     private String maSach;
     private String tenSach;
     private String tacGia;
+    private String nhaXuatBan;
     private int namXuatBan;
     private double donGia;
     private int soLuong;
@@ -23,13 +24,14 @@ public abstract class Sach implements ITinhTien {
     }
     
     // constructor co tham so
-    public Sach(String maSach, String tenSach,
-                String tacGia, int namXuatBan,
-                double donGia, int soLuong) {
+    public Sach(String maSach, String tenSach, String tacGia, 
+                    String nhaXuatBan, int namXuatBan, 
+                    double donGia, int soLuong) {
 
         this.maSach = maSach;
         this.tenSach = tenSach;
         this.tacGia = tacGia;
+        this.nhaXuatBan = nhaXuatBan;
         this.namXuatBan = namXuatBan;
         this.donGia = donGia;
         this.soLuong = soLuong;
@@ -46,6 +48,10 @@ public abstract class Sach implements ITinhTien {
 
     public String getTacGia() {
         return tacGia;
+    }
+    
+    public String getNhaXuatBan() {
+        return nhaXuatBan;
     }
 
     public int getNamXuatBan() {
@@ -73,6 +79,10 @@ public abstract class Sach implements ITinhTien {
         this.tacGia = tacGia;
     }
 
+    public void setNhaXuatBan(String nhaXuatBan) {
+        this.nhaXuatBan = nhaXuatBan;
+    }
+    
     public void setNamXuatBan(int namXuatBan) {
         this.namXuatBan = namXuatBan;
     }
@@ -97,6 +107,9 @@ public abstract class Sach implements ITinhTien {
         System.out.print("Nhap tac gia: ");
         tacGia = sc.nextLine();
 
+        System.out.print("Nhap nha xuat ban: ");
+        nhaXuatBan = sc.nextLine();
+
         System.out.print("Nhap nam xuat ban: ");
         namXuatBan = Integer.parseInt(sc.nextLine());
 
@@ -116,6 +129,7 @@ public abstract class Sach implements ITinhTien {
         return "Ma sach: " + maSach
                 + "\nTen sach: " + tenSach
                 + "\nTac gia: " + tacGia
+                + "\nNha xuat ban: " + nhaXuatBan
                 + "\nNam xuat ban: " + namXuatBan
                 + "\nDon gia: " + donGia
                 + "\nSo luong: " + soLuong;

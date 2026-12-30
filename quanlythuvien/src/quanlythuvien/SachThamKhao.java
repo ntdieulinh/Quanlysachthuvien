@@ -19,11 +19,11 @@ public class SachThamKhao extends Sach {
     }
 
     public SachThamKhao(String maSach, String tenSach,
-                        String tacGia,
+                        String tacGia, String nhaXuatBan,
                         int namXuatBan, double donGia,
                         int soLuong, double thue) {
 
-        super(maSach, tenSach, tacGia,
+        super(maSach, tenSach, tacGia, nhaXuatBan, 
                 namXuatBan, donGia, soLuong);
 
         this.thue = thue;
